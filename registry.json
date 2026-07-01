@@ -2,5 +2,11 @@
   "schemaVersion": 1,
   "name": "Meu Registry Pessoal",
   "description": "Plugins próprios que não estão no Community.",
-  "plugins": []
+  "plugins": [
+    {
+      "type": "github-release",
+      "repo": "augustos0204/web-renderer",
+      "tagPrefix": "1.0.0-beta.1"
+    }
+  ]
 }
