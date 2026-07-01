@@ -4,9 +4,17 @@
   "description": "Plugins próprios que não estão no Community.",
   "plugins": [
     {
-      "type": "github-release",
-      "repo": "augustos0204/web-renderer",
-      "tagPrefix": "1.0.0-beta.1"
+      "id": "web-renderer",
+      "name": "Web Renderer",
+      "author": "Augustos0204",
+      "version": "1.0.0-beta.1",
+      "minAppVersion": "1.0.0",
+      "tags": ["html", "renderer", "web"],
+      "source": {
+        "type": "github-release",
+        "repo": "augustos0204/web-renderer",
+        "tagPrefix": "1.0.0-beta.1"
+      }
     }
   ]
 }
